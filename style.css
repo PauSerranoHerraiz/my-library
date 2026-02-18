@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background: #f4f6f8;
+    color: #1f2933;
+    padding: 2rem;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+#newBookBtn {
+    display: block;
+    margin: 0 auto 2rem auto;
+    padding: 0.7rem 1.4rem;
+    border: none;
+    border-radius: 12px;
+    background: #6366f1;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#newBookBtn:hover {
+    background: #4f46e5;
+    transform: translateY(-1px);
+}
+
+#library {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1.2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.card {
+    background: white;
+    padding: 1.2rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+.card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.card button {
+  margin-top: 0.5rem;
+  padding: 0.45rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.card .toggle {
+  background: #10b981;
+  color: white;
+}
+
+.card .toggle:hover {
+  background: #059669;
+}
+
+.card .delete {
+  background: #ef4444;
+  color: white;
+}
+
+.card .delete:hover {
+  background: #dc2626;
+}
+
+dialog {
+  border: none;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  margin: auto;
+}
+
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.4);
+}
+
+form {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 0.8rem;
+  min-width: 260px;
+}
+
+input[type="text"],
+input[type="number"] {
+  padding: 0.6rem;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+}
+
+input:focus {
+  outline: none;
+  border-color: #6366f1;
+}
+
+label {
+  font-size: 0.9rem;
+}
+
+form button {
+  padding: 0.55rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+form button[type="submit"] {
+  background: #6366f1;
+  color: white;
+}
+
+form button[type="submit"]:hover {
+  background: #4f46e5;
+}
+
+#closeDialog {
+  background: #e5e7eb;
+}
+
+#closeDialog:hover {
+  background: #d1d5db;
+}
+
+@media (max-width: 500px) {
+  body {
+    padding: 1rem;
+  }
+
+  #library {
+    gap: 0.8rem;
+  }
+}

@@ -4,10 +4,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <title>Document</title>
+    <title>My Library</title>
 </head>
 <body>
-    
+    <h1>My Library</h1>
+
+    <button id="newBookBtn">New Book</button>
+
+    <div id="library"></div>
+
+    <dialog id="bookDialog">
+        <form id="bookForm">
+            <input type="text" id="title" placeholder="Title" required />
+            <input type="text" id="author" placeholder="Author" required />
+            <input type="number" id="pages" placeholder="Pages" required />
+
+            <label>
+                <input type="checkbox" id="read" />
+                Read
+            </label>
+
+            <button type="submit">Add Book</button>
+            <button type="button" id="closeDialog">Cancel</button>
+        </form>
+    </dialog>
 
     <script src="main.js"></script>
 </body>
